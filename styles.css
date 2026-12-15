@@ -442,3 +442,183 @@ h1:focus { outline: none; }
   white-space: nowrap;
   border: 0;
 }
+
+/* Understanding check, explanation and the talk-it-through helper */
+.cta.alt { background: var(--slate); }
+
+.ask-line {
+  margin: 1.1rem 0 0.5rem;
+  font-size: 1.6rem;
+  line-height: 1.25;
+}
+
+.small-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin: 0.9rem 0 0.3rem;
+}
+
+.small-btn {
+  min-height: 3.4rem;
+  padding: 0.55rem 0.7rem;
+  border: 2px solid var(--line);
+  border-radius: 1rem;
+  background: var(--card);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.explain-card {
+  margin: 0.7rem 0;
+  padding: 0.2rem 1.05rem 0.5rem;
+  border: 2px solid var(--line);
+  border-radius: 1rem;
+  background: var(--card);
+}
+
+.explain-card h2 { margin-top: 0.8rem; color: var(--green); }
+.explain-card p { font-size: 1.3rem; line-height: 1.45; }
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 0.5rem 0 0.9rem;
+}
+
+.bubble {
+  max-width: 92%;
+  padding: 0.75rem 1rem 0.35rem;
+  border-radius: 1.1rem;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.bubble p { margin: 0 0 0.6rem; }
+
+.bubble.helper {
+  align-self: flex-start;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-bottom-left-radius: 0.35rem;
+}
+
+.bubble.me {
+  align-self: flex-end;
+  background: var(--green-soft);
+  border: 2px solid #c6dccb;
+  border-bottom-right-radius: 0.35rem;
+  font-weight: 650;
+}
+
+.taps {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0.6rem 0;
+}
+
+.tap-reply {
+  min-height: 4rem;
+  padding: 0.7rem 1rem;
+  border: 2px solid var(--green);
+  border-radius: 1.1rem;
+  background: var(--green-soft);
+  color: var(--green);
+  font-size: 1.3rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.helper-form {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.9rem 0 0.2rem;
+}
+
+.helper-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 3.6rem;
+  padding: 0.6rem 0.9rem;
+  border: 2px solid var(--line);
+  border-radius: 1rem;
+  background: #fff;
+  font-size: 1.2rem;
+}
+
+.send-btn {
+  flex: 0 0 auto;
+  min-height: 3.6rem;
+  padding: 0.6rem 1.1rem;
+  border: 0;
+  border-radius: 1rem;
+  background: var(--slate);
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 750;
+}
+
+
+/* v3 trial: real-life questions */
+.q-progress {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--quiet);
+}
+
+.week-line {
+  margin: 0.2rem 0 0.5rem;
+  font-size: 1.35rem;
+  font-weight: 750;
+  color: var(--green);
+}
+
+.original-small {
+  margin: 0 0 0.9rem;
+  padding: 0.55rem 0.8rem;
+  border-left: 4px solid #e4d3a8;
+  background: var(--card);
+  border-radius: 0.5rem;
+  font-size: 1.02rem;
+  line-height: 1.35;
+  color: var(--quiet);
+}
+
+.original-label { font-weight: 700; }
+
+.sub-progress {
+  margin: 0 0 0.3rem;
+  font-size: 1.3rem;
+  font-weight: 750;
+  color: var(--slate);
+}
+
+.real-q {
+  font-size: clamp(1.65rem, 6.6vw, 2.15rem);
+}
+
+.safety-line {
+  margin: 0.2rem 0 0.9rem;
+  padding: 0.7rem 0.9rem;
+  border: 2px solid #e4d3a8;
+  border-radius: 0.9rem;
+  background: #fff8e8;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.result-note { margin-top: -0.3rem; }
+
+.real-list {
+  margin: 0 0 0.9rem;
+  padding-left: 1.5rem;
+  color: var(--quiet);
+  font-size: 1.08rem;
+  line-height: 1.4;
+}
+
+.real-list li { padding: 0.15rem 0; }

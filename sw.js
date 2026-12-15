@@ -1,4 +1,4 @@
-const CACHE = "gentle-confession-v2";
+const CACHE = "gentle-confession-v4";
 
 const ASSETS = [
   "./",
@@ -15,7 +15,7 @@ const ASSETS = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())
+    caches.open(CACHE).then((cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: "reload" })))).then(() => self.skipWaiting())
   );
 });
 
